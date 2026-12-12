@@ -4,256 +4,355 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriela Reis — Creative, Strategist &amp; Copywriter</title>
-<meta name="description" content="Portfolio of Gabriela Reis, creative, strategist and copywriter from Brazil.">
+<meta name="description" content="Portfolio of Gabriela Reis, creative, strategist and copywriter from Brazil. Campaigns, social media, articles and branding for Tommy Hilfiger, Tommy Jeans x HIGH, Unico Skill, BePay Bank, Revvo, Metamed and Vedas17.">
+<meta name="theme-color" content="#5e1006">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Poppins:wght@400;600&family=Alegreya:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500&family=Nunito:wght@400;600;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f2f2;--text:#1c1412;--brand:#5e1006;--white:#fff}
+:root{--brand:#5e1006;--bg:#f2f2f2;--text:#1c1412;--muted:#5b4f4b;--head:Arial,"Liberation Sans",Helvetica,sans-serif;--body:"Nunito",system-ui,sans-serif;--bar:56px}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Nunito",system-ui,sans-serif;line-height:1.35;font-size:1rem}
-img{display:block;max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.6 var(--body)}
+img{display:block;max-width:100%;height:auto}
 a{color:var(--brand)}
-h1,h2,h3{font-family:Arial,"Liberation Sans",Helvetica,sans-serif;margin:0;text-transform:uppercase;color:var(--brand)}
-.slide{padding:2.5rem 0}
-.wrap{max-width:1280px;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;margin:0;line-height:1.05}
+p{margin:0 0 1rem}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--brand);padding:.6rem 1rem;z-index:100;font-weight:800}
+.skip:focus{left:1rem;top:1rem}
+
+/* Top bar */
+.bar{position:sticky;top:0;z-index:50;height:var(--bar);background:var(--brand);color:#fff}
+.bar .wrap{height:100%;display:flex;align-items:center;gap:1.75rem}
+.bar .lang{margin-right:auto}
+.lang{font:700 .9rem var(--head);color:#fff;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lang:hover{text-decoration-thickness:2px}
+.bar nav{display:flex;gap:1.75rem}
+.bar nav a{color:#fff;text-decoration:none;font:700 .8rem var(--head);letter-spacing:.12em;text-transform:uppercase;padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .25s}
+.bar nav a:hover,.bar nav a.active{border-color:#fff}
 
 /* Cover */
-.cover{background:var(--brand);color:var(--white);min-height:100vh;position:relative;display:flex;align-items:center;padding:5rem 0}
-.cover .lang{position:absolute;top:2rem;left:2.5rem;font:700 .95rem Arial,sans-serif;color:var(--white);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-.cover .grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;width:100%}
-.cover .name{text-align:right;font-family:Arial,"Liberation Sans",sans-serif;font-weight:700;color:var(--white)}
-.cover h1{color:var(--white);font-size:clamp(3.5rem,9vw,7.5rem);line-height:1.05}
-.cover .role{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.2;margin:.5rem 0 0}
-.cover .intro p{max-width:46ch;margin:0 0 1.5rem;font-size:1.05rem;line-height:1.4}
+.cover{background:var(--brand);color:#fff;min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));display:flex;align-items:center;padding:4rem 0}
+.cover .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.cover .name{text-align:right;font-family:var(--head);font-weight:700}
+.cover h1{color:#fff;font-size:clamp(3.4rem,9vw,7.5rem);letter-spacing:-.01em}
+.cover .role{font:700 clamp(1.5rem,3.2vw,2.5rem)/1.2 var(--head);margin:.6rem 0 0;text-transform:none}
+.cover .intro p{max-width:46ch;margin:0 0 1.5rem}
+.cover .intro p:first-child{font-size:1.15rem}
+.cover .go{display:inline-flex;gap:.6rem;align-items:center;color:#fff;font:700 .85rem var(--head);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid #fff;padding-bottom:.25rem}
+.cover .go span{transition:transform .25s}
+.cover .go:hover span{transform:translateY(4px)}
 
-/* Project header */
-.project h2{text-align:center;font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:1.25rem}
-.ctx{display:grid;grid-template-columns:1fr 280px;gap:3rem;align-items:center;padding:0 1.5rem;max-width:1280px;margin:0 auto 2rem}
-.ctx p{margin:0;text-align:justify}
-.ctx strong{display:block}
-.view{font:700 1.15rem/1.2 Arial,"Liberation Sans",sans-serif;text-align:center;color:var(--brand)}
-.strip{display:flex}
-.strip img{flex:1 1 0;min-width:0;height:auto}
-.strip-sq{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+/* Section scaffolding */
+.slide{padding:5rem 0}
+.slide.tight-bottom{padding-bottom:0}
+.title{text-align:center;color:var(--brand);font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1.25rem}
+.tags{display:flex;gap:.5rem 1.25rem;flex-wrap:wrap;justify-content:center;list-style:none;margin:0 0 2rem;padding:0;font:700 .72rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tags li+li::before{content:"·";margin-right:1.25rem;color:var(--brand)}
+.ctx{display:grid;grid-template-columns:1fr 260px;gap:3rem;align-items:center;margin-bottom:2.5rem}
+.ctx p{text-align:justify;margin:0}
+.lbl{display:block;font-weight:800;margin-bottom:.2rem}
+.view{font:700 1.1rem/1.25 var(--head);color:var(--brand);text-align:center;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;transition:text-decoration-thickness .2s,letter-spacing .25s}
+.view:hover{text-decoration-thickness:3px;letter-spacing:.01em}
+.view::after{content:" →";display:inline-block;transition:transform .25s}
+.view:hover::after{transform:translateX(4px)}
 
-/* Pills */
-.pill{display:inline-block;background:var(--brand);color:var(--white);font:700 1.2rem Arial,"Liberation Sans",sans-serif;text-transform:uppercase;padding:.6rem 2rem .5rem;border-radius:999px 999px 0 0}
-.pill.round{border-radius:999px;font-size:.95rem;padding:.55rem 1.2rem;margin-top:-1.1rem;position:relative}
+/* Tab pills (as in the original) */
+.tab{display:inline-block;background:var(--brand);color:#fff;font:700 1.15rem var(--head);text-transform:uppercase;letter-spacing:.02em;padding:.55rem 1.6rem .45rem;border-radius:999px 999px 0 0;text-decoration:none;white-space:nowrap;position:relative;z-index:1}
+.tab.round{border-radius:999px;font-size:.9rem;padding:.5rem 1.2rem;letter-spacing:.05em}
+.dl .tab{font-size:1rem}
+
+/* Image strips and zoom */
+.strip{display:grid;gap:0}
+.zoom{position:relative;display:block;padding:0;border:0;background:#241210;cursor:zoom-in;overflow:hidden;width:100%;height:100%}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img,.zoom:focus-visible img{transform:scale(1.04)}
+.s-tj{grid-template-columns:1.78fr 1fr;aspect-ratio:2.78/1}
+.s-th{grid-template-columns:1.97fr 1fr;aspect-ratio:2.97/1}
+.s-ve{grid-template-columns:1fr 1fr;aspect-ratio:3.56/1}
 
 /* Unico */
-.unico .top{display:grid;grid-template-columns:1fr 340px;gap:3rem;align-items:start}
-.unico .top p{margin:0 0 1rem;text-align:justify}
-.unico small{display:block;color:var(--brand);font-family:Poppins,sans-serif;font-size:.85rem}
-.dl{text-align:center}
-.dl img{width:100%}
-.dl .pill{margin-bottom:0}
-.dl a.read{display:block;text-align:right;font:400 .8rem Poppins,sans-serif;margin-top:.5rem}
-.center{text-align:center}
-.social4{display:grid;grid-template-columns:repeat(4,1fr);max-width:900px;margin:0 auto}
-.hint{font:400 .8rem Poppins,sans-serif;color:var(--brand);margin:0 0 1rem}
+.two{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:3.5rem;align-items:start}
+.media{text-align:center}
+.grid4{display:grid;grid-template-columns:1fr 1fr}
+.grid4 .zoom{aspect-ratio:4/5}
+.side p{text-align:justify}
+.handle{font:400 .85rem "Poppins",sans-serif;color:var(--brand);text-align:right;margin:0}
+.dl{max-width:260px;margin:2.25rem auto 0;text-align:center}
+.dl .zoom{aspect-ratio:485/350}
+.dl .read{display:block;text-align:right;font:400 .8rem "Poppins",sans-serif;margin-top:.5rem}
+.hint{font:400 .8rem "Poppins",sans-serif;color:var(--brand);margin:0 0 1.25rem}
 .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;max-width:960px;margin:0 auto}
-.video{text-align:center}
-.video img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px}
-.video .pill{border-radius:999px;font-size:.95rem;padding:.5rem 1.2rem;margin-top:-1.1rem;position:relative}
+.video{display:block;text-decoration:none;text-align:center}
+.video .pic{position:relative;display:block;border-radius:26px;overflow:hidden;aspect-ratio:9/16;background:#241210}
+.video img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.video:hover img{transform:scale(1.04)}
+.video .pic::after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%235e1006'/%3E%3C/svg%3E") center/30px no-repeat;opacity:.0;transform:scale(.85);transition:opacity .25s,transform .25s}
+.video:hover .pic::after,.video:focus-visible .pic::after{opacity:1;transform:none}
+.video .tab{margin-top:-1.1rem;position:relative}
 
 /* BePay */
-.bepay .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.bepay .collage{display:grid;grid-template-columns:1fr 1fr;max-width:620px;margin:0 auto}
-.bepay .social{text-align:center}
-.bepay .social .pill{margin-bottom:-.5rem;position:relative;z-index:1}
-.bepay p{margin:0 0 1.25rem;text-align:justify}
-.article-box{text-align:center}
-.article-card{background:#fff;padding:1rem 1.2rem;text-align:left;font-family:"Open Sans",Arial,sans-serif;font-size:.85rem;color:#555}
-.article-card a{display:block;color:#c0140c;font-weight:700;font-size:1.3rem;line-height:1.2;text-decoration:none;margin:.5rem 0}
-.article-card small{color:#777}
+.bepay .two{grid-template-columns:minmax(0,460px) 1fr;align-items:center}
+.card{display:block;background:#fff;padding:1rem 1.2rem;text-align:left;text-decoration:none;color:#555;font:400 .9rem/1.45 "Open Sans",Arial,sans-serif;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.card b{display:block;color:#c0140c;font-size:1.3rem;line-height:1.2;margin:.5rem 0}
+.card small{color:#777}
+.art{text-align:center;max-width:460px;margin:2rem auto 0}
 
 /* Blog */
-.blog h2{margin:1rem 0 3rem}
-.blog .list{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 3rem;max-width:1000px;margin:0 auto}
-.blog .item{display:grid;grid-template-columns:110px 1fr;gap:2rem;align-items:center}
-.blog .circle{width:110px;height:110px;border-radius:50%;background:#e0dad6;overflow:hidden;object-fit:cover}
-.blog .item a.thumb{display:block;line-height:0}
-.blog .item a{font-family:Alegreya,Georgia,serif;font-size:1.1rem;text-align:center;line-height:1.25}
-
-/* Placeholders */
-.ph{background:#e0dad6;color:#6b5f5b;display:grid;place-items:center;text-align:center;font-size:.85rem;padding:.5rem}
-
-/* Vedas */
-.vedas-strip{display:grid;grid-template-columns:repeat(3,1fr)}
-.vedas-strip .ph{aspect-ratio:1/1}
+.blog .title{margin-bottom:2.5rem}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:2.25rem 4rem;max-width:1000px;margin:0 auto}
+.item{display:grid;grid-template-columns:110px 1fr;gap:2rem;align-items:center;text-decoration:none}
+.item .circle{width:110px;height:110px;border-radius:50%;overflow:hidden;background:#e0dad6;transition:transform .35s}
+.item .circle img{width:100%;height:100%;object-fit:cover}
+.item:hover .circle{transform:scale(1.08)}
+.item h3{font:500 1.1rem/1.25 "Alegreya",Georgia,serif;text-transform:none;text-align:center;color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.item .src{display:block;font:700 .62rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:.35rem}
 
 /* Author's note */
-.note{background:var(--brand);color:var(--white);font-family:Arial,"Liberation Sans",sans-serif;padding:3rem 0 4rem}
-.note h2{color:var(--white);text-transform:none;font-style:italic;font-size:clamp(2rem,4vw,2.6rem);margin-bottom:1rem}
+.note{background:var(--brand);color:#fff;font-family:var(--head);padding:5rem 0}
+.note h2{text-transform:none;font-style:italic;font-weight:700;color:#fff;font-size:clamp(2rem,4vw,2.8rem);margin-bottom:1.25rem}
 .note .grid{display:grid;grid-template-columns:1.4fr 1fr;gap:4rem}
-.note p{margin:0 0 1.4rem;font-size:1.1rem;line-height:1.5;max-width:46ch}
-.note .side{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding-top:3rem}
-.polaroid{background:#f2f2ee;padding:.7rem .7rem 3.5rem;width:min(100%,320px);border:1px solid #2a1a16}
-.polaroid .ph{aspect-ratio:4/3.1;background:#3b0a04;color:#e8d9d5}
-.polaroid img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
-.touch{margin-top:2rem;line-height:1.5}
+.note p{font-size:1.1rem;line-height:1.5;max-width:46ch;margin:0 0 1.3rem}
+.note .side{display:flex;flex-direction:column;justify-content:space-between;gap:2rem;padding-top:2rem}
+.polaroid{margin:0;background:#f2f2ee;padding:.9rem .9rem 5rem;width:min(100%,340px);border:1px solid #2a1a16;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .45s}
+.polaroid:hover{transform:rotate(-2deg)}
+.polaroid img{width:100%;aspect-ratio:1.045/1;object-fit:cover;object-position:50% 0;outline:1px solid #2a1a16}
+.touch{line-height:1.6}
 .touch em{font-weight:700}
-.touch a{color:var(--white);display:block}
+.touch a{display:block;color:#fff;text-decoration:none;width:max-content;max-width:100%;border-bottom:1px solid transparent;transition:border-color .2s}
+.touch a:hover{border-color:#fff}
+.touch a.in{text-decoration:underline;margin-top:1rem}
+footer{text-align:center;padding:1.5rem 1rem;color:var(--muted);font-size:.9rem}
 
-@media (max-width:820px){
-  .cover .grid,.ctx,.unico .top,.bepay .grid,.note .grid,.blog .list{grid-template-columns:1fr}
+.top{position:fixed;right:1.25rem;bottom:1.25rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.top.show{opacity:1;pointer-events:auto}
+
+/* Lightbox */
+dialog.lightbox{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100%;height:100%;color:#fff}
+dialog.lightbox::backdrop{background:rgba(25,6,3,.93)}
+.lb{width:100%;height:100%;display:grid;place-items:center;padding:3.5rem 1rem}
+.lb figure{margin:0;display:grid;gap:.75rem;justify-items:center}
+.lb img{max-width:min(92vw,1200px);max-height:80vh;width:auto;height:auto}
+.lb figcaption{font-size:.9rem;opacity:.8;text-align:center}
+.lb button{position:absolute;background:none;color:#fff;border:1.5px solid rgba(255,255,255,.6);width:44px;height:44px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.lb button:hover{background:#fff;color:var(--brand)}
+.lb .close{top:1rem;right:1rem}.lb .prev{left:1rem;top:50%}.lb .next{right:1rem;top:50%}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.no-js .reveal{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .cover .grid,.ctx,.two,.bepay .two,.note .grid,.list{grid-template-columns:1fr}
   .cover .name{text-align:left}
-  .ctx{gap:1.25rem}
-  .strip{flex-direction:column}
-  .social4{grid-template-columns:1fr 1fr}
+  .ctx{gap:1.25rem}.view{text-align:left}
+  .two{gap:2.5rem}
+}
+@media (max-width:640px){
+  .bar nav{display:none}
+  .s-tj,.s-th,.s-ve{grid-template-columns:1fr;aspect-ratio:auto}
+  .s-tj .zoom,.s-th .zoom,.s-ve .zoom{height:auto}
   .videos{grid-template-columns:1fr;max-width:300px;gap:2.5rem}
-  .vedas-strip{grid-template-columns:1fr}
+  .item{grid-template-columns:90px 1fr;gap:1.25rem}.item .circle{width:90px;height:90px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
-<body>
+<body class="no-js">
+<a class="skip" href="#main">Skip to content / Ir para o conteúdo</a>
 
-<!-- 1. Cover -->
-<header class="cover">
-  <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Switch language">PT-BR</button>
+<header class="bar">
+  <div class="wrap">
+    <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Switch language">PT-BR</button>
+    <nav aria-label="Main">
+      <a href="#work"><span data-i18n="nav_work">Work</span></a>
+      <a href="#blog"><span data-i18n="nav_blog">Blog</span></a>
+      <a href="#about"><span data-i18n="nav_about">About</span></a>
+      <a href="#contact"><span data-i18n="nav_contact">Contact</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- Cover -->
+<header class="cover" id="top">
   <div class="wrap grid">
     <div class="name">
-      <h1>GABRIELA<br>REIS</h1>
-      <p class="role" data-i18n="role">creative, strategist &amp;<br>copywriter</p>
+      <h1>Gabriela<br>Reis</h1>
+      <p class="role"><span data-i18n="role">creative, strategist &amp;<br>copywriter</span></p>
     </div>
     <div class="intro">
       <p><span data-i18n="p0">I’m a Creative Copywriter with a background in advertising, social media and digital content — bringing together creativity, strategy and storytelling to build meaningful brand communication.</span></p>
       <p><span data-i18n="p1">My work spans different formats and channels, from advertising campaigns and social media content to performance ads, email marketing and landing pages. Throughout my experience, I’ve combined research, brand insights and creative thinking to develop copy that connects with audiences and supports communication goals.</span></p>
       <p><span data-i18n="p2">This portfolio is meant to showcase not only the work I’ve created, but also how I think as a creative — exploring ideas, understanding brands, finding the right words and turning insights into compelling stories.</span></p>
+      <a class="go" href="#work"><span data-i18n="cta_work">View my work</span> <span aria-hidden="true">↓</span></a>
     </div>
   </div>
 </header>
 
-<main>
-
-<!-- 2. Tommy Jeans x HIGH -->
-<section class="slide project" style="padding-bottom:0">
-  <h2>Tommy Jeans x HIGH Company</h2>
-  <div class="ctx">
-    <div><strong data-i18n="ctx">Context:</strong>
-      <p><span data-i18n="p3">Tommy Jeans introduces its latest collaboration, unveiling a collection for the winter season. Blending Y2K influences with streetwear. As part of the creative team, I worked as a copywriter, developing the campaign concept, core messaging, and storytelling. I also contributed to creative copy and communication assets, ensuring consistency with the brands’ identities and the campaign’s overall direction.</span></p></div>
-    <a class="view" href="https://www.behance.net/gallery/209497983/Tommy-Jeans-X-HIGH" target="_blank" rel="noopener" data-i18n="view">click here to view the complete material</a>
-  </div>
-  <div class="strip">
-    <img style="flex-grow:1.78" src="images/WhatsApp%20Image%202026-12-11%20at%2019.48.12.jpeg" alt="Tommy Jeans x HIGH campaign collage">
-    <img style="flex-grow:1" src="images/WhatsApp%20Image%202026-12-11%20at%2019.48.12%20(1).jpeg" alt="Tommy Jeans x HIGH campaign post">
-  </div>
-</section>
-
-<!-- 3. Tommy Hilfiger -->
-<section class="slide project" style="padding-bottom:0">
-  <h2>Tommy Hilfiger | 1985</h2>
-  <div class="ctx">
-    <div><strong data-i18n="ctx">Context:</strong>
-      <p><span data-i18n="p4">The collection draws upon the brand’s origins in 1985, centered on a narrative of impeccable quality, sophisticated design, and cutting-edge technology. The creative work is organized into 12 themes, which serve to reinforce a concise message by exploring elements that strengthen the brand’s positioning of excellence.</span></p></div>
-    <a class="view" href="https://www.behance.net/gallery/205874389/Tommy-Hilfiger-1985" target="_blank" rel="noopener" data-i18n="view">click here to view the complete material</a>
-  </div>
-  <div class="strip-sq">
-    <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.50.11.jpeg" alt="Tommy Hilfiger 1985 — Less is more">
-    <!-- TODO: middle post from the template (polo, "A fusão entre o estilo preppy e o universo") not provided yet -->
-    <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.50.11%20(2).jpeg" alt="Tommy Hilfiger 1985 — knitwear">
-  </div>
-</section>
-
-<!-- 4. Unico Skill -->
-<section class="slide project unico">
-  <div class="wrap">
-    <div class="top">
-      <div>
-        <p><strong data-i18n="ctx">Context:</strong><br><span data-i18n="p5">Unico Skill is a corporate education platform that connects companies and employees with learning and professional development opportunities.</span></p>
-        <p><span data-i18n="p6">Worked as a copywriter, developing content for social media, educational materials, performance campaigns, and internal communications. I created brand-aligned messaging tailored to different audiences and communication goals, translating topics related to education and professional development into engaging and accessible content.</span></p>
-        <small><span data-i18n="more">see more of my work at: @unicoskill</span></small>
-      </div>
-      <div class="dl">
-        <span class="pill"><span data-i18n="dl">Downloadable material</span></span>
-        <a href="https://drive.google.com/file/d/1TBey8R3OEzOWomuVtHKqNGsMIcA7iLt7/view" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.54.jpeg" alt="O impacto mensurável do vale-educação"></a>
-        <a class="read" href="https://drive.google.com/file/d/1TBey8R3OEzOWomuVtHKqNGsMIcA7iLt7/view" target="_blank" rel="noopener"><u><span data-i18n="read">click here to read</span></u></a>
-      </div>
-    </div>
-    <div class="center" style="margin-top:1rem"><span class="pill"><span data-i18n="sm">Social media</span></span></div>
-    <div class="social4">
-      <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23.jpeg" alt="As pessoas não estão estudando IA">
-      <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20(3).jpeg" alt="iFood disponibiliza educação ilimitada">
-      <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20(2).jpeg" alt="Talento abre portas">
-      <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20(1).jpeg" alt="Como seria se você tivesse acesso à educação">
+<!-- Tommy Jeans -->
+<section class="slide tight-bottom" id="work">
+  <div class="wrap reveal">
+    <h2 class="title">Tommy Jeans x HIGH Company</h2>
+    <ul class="tags"><li><span data-i18n="t_concept">Campaign concept</span></li><li><span data-i18n="t_messaging">Core messaging</span></li><li><span data-i18n="t_story">Storytelling</span></li></ul>
+    <div class="ctx">
+      <p><strong class="lbl"><span data-i18n="ctx">Context:</span></strong><span data-i18n="p3">Tommy Jeans introduces its latest collaboration, unveiling a collection for the winter season. Blending Y2K influences with streetwear. As part of the creative team, I worked as a copywriter, developing the campaign concept, core messaging, and storytelling. I also contributed to creative copy and communication assets, ensuring consistency with the brands’ identities and the campaign’s overall direction.</span></p>
+      <a class="view" href="https://www.behance.net/gallery/209497983/Tommy-Jeans-X-HIGH" target="_blank" rel="noopener"><span data-i18n="view2">View complete material</span></a>
     </div>
   </div>
+  <div class="strip s-tj reveal" data-gallery="tj">
+    <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.48.12.jpeg" width="1400" height="788" loading="lazy" alt="Tommy Jeans x HIGH — campaign collage"></button>
+    <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.48.12%20%281%29.jpeg" width="1200" height="1200" loading="lazy" alt="Tommy Jeans x HIGH — campaign post"></button>
+  </div>
 </section>
 
+<!-- Tommy Hilfiger -->
+<section class="slide tight-bottom">
+  <div class="wrap reveal">
+    <h2 class="title">Tommy Hilfiger | 1985</h2>
+    <ul class="tags"><li><span data-i18n="t_campaign">Campaign copy</span></li><li><span data-i18n="t_themes">12 themes</span></li></ul>
+    <div class="ctx">
+      <p><strong class="lbl"><span data-i18n="ctx">Context:</span></strong><span data-i18n="p4">The collection draws upon the brand’s origins in 1985, centered on a narrative of impeccable quality, sophisticated design, and cutting-edge technology. The creative work is organized into 12 themes, which serve to reinforce a concise message by exploring elements that strengthen the brand’s positioning of excellence.</span></p>
+      <a class="view" href="https://www.behance.net/gallery/205874389/Tommy-Hilfiger-1985" target="_blank" rel="noopener"><span data-i18n="view2">View complete material</span></a>
+    </div>
+  </div>
+  <div class="strip s-th reveal" data-gallery="th">
+    <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.50.11%20%281%29.jpeg" width="1400" height="712" loading="lazy" alt="Tommy Hilfiger 1985 — It's Tommy"></button>
+    <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.50.11.jpeg" width="1080" height="1080" loading="lazy" alt="Tommy Hilfiger 1985 — Less is more"></button>
+  </div>
+</section>
+
+<!-- Unico Skill -->
 <section class="slide unico">
   <div class="wrap">
-    <p class="hint" data-i18n="h1">click on the cover to watch :)</p>
-    <div class="videos">
-      <div class="video"><a href="https://www.instagram.com/p/DfXTfkAB6t1/" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13%20(2).jpeg" alt="Quem mais busca aprender sobre saúde mental em 2026?"></a><span class="pill"><span data-i18n="sc">Script and caption</span></span></div>
-      <div class="video"><a href="https://www.instagram.com/p/DdCpO_wAVG_/" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13%20(1).jpeg" alt="Terminei os estudos"></a><span class="pill"><span data-i18n="sc">Script and caption</span></span></div>
-      <div class="video"><a href="https://www.instagram.com/p/DdFMYoWABaF/" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13.jpeg" alt="Em profissionais melhores"></a><span class="pill"><span data-i18n="sc">Script and caption</span></span></div>
+    <h2 class="title reveal">Unico Skill</h2>
+    <ul class="tags reveal"><li><span data-i18n="sm">Social media</span></li><li><span data-i18n="t_edu">Educational materials</span></li><li><span data-i18n="t_perf">Performance campaigns</span></li><li><span data-i18n="t_internal">Internal communications</span></li></ul>
+    <div class="two reveal">
+      <div class="media">
+        <span class="tab round"><span data-i18n="sm">Social media</span></span>
+        <div class="grid4" data-gallery="unico" style="margin-top:-1.05rem">
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23.jpeg" width="1078" height="1350" loading="lazy" alt="Unico Skill — As pessoas não estão estudando IA"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20%283%29.jpeg" width="1170" height="1463" loading="lazy" alt="Unico Skill — iFood disponibiliza educação ilimitada"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20%282%29.jpeg" width="1080" height="1350" loading="lazy" alt="Unico Skill — Talento abre portas"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20%281%29.jpeg" width="1080" height="1350" loading="lazy" alt="Unico Skill — Como seria se você tivesse acesso à educação"></button>
+        </div>
+      </div>
+      <div class="side">
+        <p><strong class="lbl"><span data-i18n="ctx">Context:</span></strong><span data-i18n="p5">Unico Skill is a corporate education platform that connects companies and employees with learning and professional development opportunities.</span></p>
+        <p><span data-i18n="p6">Worked as a copywriter, developing content for social media, educational materials, performance campaigns, and internal communications. I created brand-aligned messaging tailored to different audiences and communication goals, translating topics related to education and professional development into engaging and accessible content.</span></p>
+        <p class="handle"><span data-i18n="more">see more of my work at: @unicoskill</span></p>
+        <div class="dl">
+          <span class="tab"><span data-i18n="dl">Downloadable material</span></span>
+          <a class="zoom" href="https://drive.google.com/file/d/1TBey8R3OEzOWomuVtHKqNGsMIcA7iLt7/view" target="_blank" rel="noopener" style="cursor:pointer"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.54.jpeg" width="485" height="350" loading="lazy" alt="O impacto mensurável do vale-educação"></a>
+          <a class="read" href="https://drive.google.com/file/d/1TBey8R3OEzOWomuVtHKqNGsMIcA7iLt7/view" target="_blank" rel="noopener"><u><span data-i18n="read">click here to read</span></u></a>
+        </div>
+      </div>
+    </div>
+    <div class="reveal" style="margin-top:5rem">
+      <p class="hint"><span data-i18n="h1">click on the cover to watch :)</span></p>
+      <div class="videos">
+        <a class="video" href="https://www.instagram.com/p/DfXTfkAB6t1/" target="_blank" rel="noopener"><span class="pic"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13%20%282%29.jpeg" width="900" height="1600" loading="lazy" alt="Quem mais busca aprender sobre saúde mental em 2026?"></span><span class="tab round"><span data-i18n="sc">Script and caption</span></span></a>
+        <a class="video" href="https://www.instagram.com/p/DdCpO_wAVG_/" target="_blank" rel="noopener"><span class="pic"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13%20%281%29.jpeg" width="640" height="1136" loading="lazy" alt="Terminei os estudos"></span><span class="tab round"><span data-i18n="sc">Script and caption</span></span></a>
+        <a class="video" href="https://www.instagram.com/p/DdFMYoWABaF/" target="_blank" rel="noopener"><span class="pic"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13.jpeg" width="640" height="1136" loading="lazy" alt="Em profissionais melhores"></span><span class="tab round"><span data-i18n="sc">Script and caption</span></span></a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 5. BePay Bank -->
+<!-- BePay Bank -->
 <section class="slide bepay">
-  <div class="wrap grid">
-    <div class="social">
-      <span class="pill"><span data-i18n="sm">Social media</span></span>
-      <div class="collage">
-        <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40.jpeg" alt="BePay Bank — O mundo mais próximo e seguro para todos">
-        <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20(1).jpeg" alt="BePay Bank x g1">
-        <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20(2).jpeg" alt="BePay Bank — Envie dinheiro para o mundo todo de forma">
-        <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20(3).jpeg" alt="BePay Bank — Transferências internacionais">
+  <div class="wrap">
+    <h2 class="title reveal">BePay Bank</h2>
+    <ul class="tags reveal"><li><span data-i18n="sm">Social media</span></li><li><span data-i18n="t_email">Email marketing</span></li><li><span data-i18n="t_tone">Tone of voice</span></li><li><span data-i18n="t_articles">Articles</span></li></ul>
+    <div class="two reveal">
+      <div class="media">
+        <span class="tab round"><span data-i18n="sm">Social media</span></span>
+        <div class="grid4" data-gallery="bepay" style="margin-top:-1.05rem">
+          <button class="zoom" type="button" style="aspect-ratio:1"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40.jpeg" width="1080" height="1080" loading="lazy" alt="BePay Bank — O mundo mais próximo e seguro para todos"></button>
+          <button class="zoom" type="button" style="aspect-ratio:1"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20%281%29.jpeg" width="800" height="800" loading="lazy" alt="BePay Bank x g1"></button>
+          <button class="zoom" type="button" style="aspect-ratio:1"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20%282%29.jpeg" width="600" height="600" loading="lazy" alt="BePay Bank — Envie dinheiro para o mundo todo de forma"></button>
+          <button class="zoom" type="button" style="aspect-ratio:1"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20%283%29.jpeg" width="600" height="600" loading="lazy" alt="BePay Bank — Transferências internacionais"></button>
+        </div>
       </div>
-    </div>
-    <div>
-      <p><strong data-i18n="ctx">Context:</strong><br><span data-i18n="p7">BePay Bank is a business division of BePay Tech, a pioneering solution offering instant international payments and transfers through Visa Direct.</span></p>
-      <p><span data-i18n="p8">As the account's lead copywriter, I created content for social media and email marketing, while also contributing to the brand's development, helping shape its tone of voice, messaging, and positioning. I also wrote articles featured in major media outlets, including G1, expanding the brand's reach through editorial content.</span></p>
-      <div class="article-box">
-        <span class="pill" style="border-radius:999px 999px 0 0"><u><span data-i18n="art">Article writing</span></u></span>
-        <div class="article-card">
-          BePay Bank - Transferências Internacionais
-          <a href="https://g1.globo.com/sp/campinas-regiao/especial-publicitario/bepay-bank/bepay-bank-transferencias-internacionais/noticia/2024/03/21/anywhere-office-uma-realidade-do-mundo-moderno.ghtml" target="_blank" rel="noopener">Anywhere office: uma realidade do mundo moderno</a>
-          Empresas podem contar com soluções de pagamento internacional, como as fornecidas pela BePay Bank, para enviar pagamentos a colaboradores em qualquer parte do mundo.
-          <br><small>Há 5 meses — Em BePay Bank - Transferências Internacionais</small>
+      <div>
+        <p style="text-align:justify"><strong class="lbl"><span data-i18n="ctx">Context:</span></strong><span data-i18n="p7">BePay Bank is a business division of BePay Tech, a pioneering solution offering instant international payments and transfers through Visa Direct.</span></p>
+        <p style="text-align:justify"><span data-i18n="p8">As the account's lead copywriter, I created content for social media and email marketing, while also contributing to the brand's development, helping shape its tone of voice, messaging, and positioning. I also wrote articles featured in major media outlets, including G1, expanding the brand's reach through editorial content.</span></p>
+        <div class="art">
+          <span class="tab"><span data-i18n="art">Article writing</span></span>
+          <a class="card" href="https://g1.globo.com/sp/campinas-regiao/especial-publicitario/bepay-bank/bepay-bank-transferencias-internacionais/noticia/2024/03/21/anywhere-office-uma-realidade-do-mundo-moderno.ghtml" target="_blank" rel="noopener">
+            BePay Bank - Transferências Internacionais
+            <b>Anywhere office: uma realidade do mundo moderno</b>
+            Empresas podem contar com soluções de pagamento internacional, como as fornecidas pela BePay Bank, para enviar pagamentos a colaboradores em qualquer parte do mundo.
+            <br><small>Há 5 meses — Em BePay Bank - Transferências Internacionais</small>
+          </a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 6. Blog articles -->
-<section class="slide blog">
-  <div class="wrap">
-    <p class="hint" data-i18n="h2">click on the title to read :)</p>
-    <h2 class="center"><span data-i18n="blog">Blog Articles | Revvo &amp; Metamed</span></h2>
+<!-- Blog -->
+<section class="slide blog" id="blog">
+  <div class="wrap reveal">
+    <p class="hint"><span data-i18n="h2">click on the title to read :)</span></p>
+    <h2 class="title"><span data-i18n="blog">Blog Articles | Revvo &amp; Metamed</span></h2>
     <div class="list">
-      <div class="item"><a class="thumb" href="http://revvo.com.br/como-criar-um-plano-de-onboarding-personalizado/" target="_blank" rel="noopener"><img class="circle" src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46.jpeg" alt="Onboarding"></a><a href="http://revvo.com.br/como-criar-um-plano-de-onboarding-personalizado/" target="_blank" rel="noopener">Como Criar um Plano de Onboarding Personalizado</a></div>
-      <div class="item"><a class="thumb" href="https://www.metamed.com.br/blog/seguranca-e-saude-no-trabalho-no-aplicativo-esocial" target="_blank" rel="noopener"><img class="circle" src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20(2).jpeg" alt="eSocial"></a><a href="https://www.metamed.com.br/blog/seguranca-e-saude-no-trabalho-no-aplicativo-esocial" target="_blank" rel="noopener">Segurança e Saúde no Trabalho no aplicativo eSocial</a></div>
-      <div class="item"><a class="thumb" href="https://revvo.com.br/o-impacto-dos-treinamentos-para-liderancas-na-performance-da-empresa/" target="_blank" rel="noopener"><img class="circle" src="images/WhatsApp%20Image%202026-12-11%20at%2020.06.13.jpeg" alt="Treinamentos para lideranças"></a><a href="https://revvo.com.br/o-impacto-dos-treinamentos-para-liderancas-na-performance-da-empresa/" target="_blank" rel="noopener">O Impacto dos Treinamentos para Lideranças na Performance da Empresa</a></div>
-      <div class="item"><a class="thumb" href="https://www.metamed.com.br/blog/julho-amarelo-mes-de-conscientizacao-das-hepatites-virais" target="_blank" rel="noopener"><img class="circle" src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20(4).jpeg" alt="Julho Amarelo"></a><a href="https://www.metamed.com.br/blog/julho-amarelo-mes-de-conscientizacao-das-hepatites-virais" target="_blank" rel="noopener">Julho Amarelo - Mês de conscientização das hepatites virais</a></div>
-      <div class="item"><a class="thumb" href="https://revvo.com.br/guia-pratico-de-como-medir-o-roi-do-treinamento-e-desenvolvimento/" target="_blank" rel="noopener"><img class="circle" src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20(1).jpeg" alt="ROI"></a><a href="https://revvo.com.br/guia-pratico-de-como-medir-o-roi-do-treinamento-e-desenvolvimento/" target="_blank" rel="noopener">Guia prático de como medir o ROI do Treinamento e Desenvolvimento</a></div>
-      <div class="item"><a class="thumb" href="https://www.metamed.com.br/blog/tudo-o-que-voce-precisa-saber-sobre-a-nr-06" target="_blank" rel="noopener"><img class="circle" src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20(3).jpeg" alt="NR-06"></a><a href="https://www.metamed.com.br/blog/tudo-o-que-voce-precisa-saber-sobre-a-nr-06" target="_blank" rel="noopener">Tudo o que você precisa saber sobre a NR-06</a></div>
+      <a class="item" href="http://revvo.com.br/como-criar-um-plano-de-onboarding-personalizado/" target="_blank" rel="noopener">
+        <span class="circle"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46.jpeg" width="1538" height="864" loading="lazy" alt=""></span>
+        <div><span class="src">Revvo</span><h3>Como Criar um Plano de Onboarding Personalizado</h3></div>
+      </a>
+      <a class="item" href="https://www.metamed.com.br/blog/seguranca-e-saude-no-trabalho-no-aplicativo-esocial" target="_blank" rel="noopener">
+        <span class="circle"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%282%29.jpeg" width="1600" height="1066" loading="lazy" alt=""></span>
+        <div><span class="src">Metamed</span><h3>Segurança e Saúde no Trabalho no aplicativo eSocial</h3></div>
+      </a>
+      <a class="item" href="https://revvo.com.br/o-impacto-dos-treinamentos-para-liderancas-na-performance-da-empresa/" target="_blank" rel="noopener">
+        <span class="circle"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.06.13.jpeg" width="1600" height="1062" loading="lazy" alt=""></span>
+        <div><span class="src">Revvo</span><h3>O Impacto dos Treinamentos para Lideranças na Performance da Empresa</h3></div>
+      </a>
+      <a class="item" href="https://www.metamed.com.br/blog/julho-amarelo-mes-de-conscientizacao-das-hepatites-virais" target="_blank" rel="noopener">
+        <span class="circle"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%284%29.jpeg" width="1600" height="1066" loading="lazy" alt=""></span>
+        <div><span class="src">Metamed</span><h3>Julho Amarelo - Mês de conscientização das hepatites virais</h3></div>
+      </a>
+      <a class="item" href="https://revvo.com.br/guia-pratico-de-como-medir-o-roi-do-treinamento-e-desenvolvimento/" target="_blank" rel="noopener">
+        <span class="circle"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%281%29.jpeg" width="739" height="415" loading="lazy" alt=""></span>
+        <div><span class="src">Revvo</span><h3>Guia prático de como medir o ROI do Treinamento e Desenvolvimento</h3></div>
+      </a>
+      <a class="item" href="https://www.metamed.com.br/blog/tudo-o-que-voce-precisa-saber-sobre-a-nr-06" target="_blank" rel="noopener">
+        <span class="circle"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%283%29.jpeg" width="626" height="417" loading="lazy" alt=""></span>
+        <div><span class="src">Metamed</span><h3>Tudo o que você precisa saber sobre a NR-06</h3></div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- 7. Vedas17 -->
-<section class="slide project" style="padding-bottom:0">
-  <h2>Vedas17 | Branding</h2>
-  <div class="ctx">
-    <div><strong data-i18n="ctx">Context:</strong>
-      <p><span data-i18n="p9">Vedas17 is a boutique research institute that stands out in the market with its unique and personalized approach. We took on the challenge of redefining Vedas17's identity to reflect its expertise in qualitative research and to strengthen its authority in the market. As a reference in uncovering people's motivations and needs, Vedas17 is a long-standing essential partner to the country's leading companies, offering data-driven guidance and deep market understanding.</span></p></div>
-    <a class="view" href="https://www.behance.net/gallery/201966403/Branding-Vedas17" target="_blank" rel="noopener" data-i18n="view">click here to view the complete material</a>
+<!-- Vedas17 -->
+<section class="slide tight-bottom">
+  <div class="wrap reveal">
+    <h2 class="title">Vedas17 | Branding</h2>
+    <ul class="tags"><li><span data-i18n="t_branding">Branding</span></li><li><span data-i18n="t_identity">Brand identity</span></li></ul>
+    <div class="ctx">
+      <p><strong class="lbl"><span data-i18n="ctx">Context:</span></strong><span data-i18n="p9">Vedas17 is a boutique research institute that stands out in the market with its unique and personalized approach. We took on the challenge of redefining Vedas17's identity to reflect its expertise in qualitative research and to strengthen its authority in the market. As a reference in uncovering people's motivations and needs, Vedas17 is a long-standing essential partner to the country's leading companies, offering data-driven guidance and deep market understanding.</span></p>
+      <a class="view" href="https://www.behance.net/gallery/201966403/Branding-Vedas17" target="_blank" rel="noopener"><span data-i18n="view2">View complete material</span></a>
+    </div>
   </div>
-  <div class="strip">
-    <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.17.jpeg" alt="Vedas17 — dados sobre pessoas">
-    <img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.18.jpeg" alt="Vedas17 — coletar, entender, transformar">
+  <div class="strip s-ve reveal" data-gallery="ve">
+    <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.17.jpeg" width="1400" height="788" loading="lazy" alt="Vedas17 — dados sobre pessoas"></button>
+    <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.18.jpeg" width="1400" height="788" loading="lazy" alt="Vedas17 — coletar, entender, transformar"></button>
   </div>
 </section>
+</main>
 
-<!-- 8. Author's note -->
-<section class="note">
-  <div class="wrap">
+<!-- Author's note -->
+<section class="note" id="about">
+  <div class="wrap reveal">
     <h2><span data-i18n="note">author's note</span></h2>
     <div class="grid">
       <div>
@@ -264,39 +363,54 @@ h1,h2,h3{font-family:Arial,"Liberation Sans",Helvetica,sans-serif;margin:0;text-
         <p><span data-i18n="p14">Outside of work, I'm a recent gaming enthusiast :)</span></p>
       </div>
       <div class="side">
-        <div class="polaroid"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.51.jpeg" alt="Gabriela Reis"></div>
+        <figure class="polaroid"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.51.jpeg" width="1200" height="1600" loading="lazy" alt="Gabriela Reis"></figure>
         <div class="touch" id="contact">
           <em><span data-i18n="touch">Get in touch:</span></em>
-          <a href="tel:+5511989352441" style="text-decoration:none">11 98935-2441</a>
-          <a href="mailto:gbrielamonteiroreis@gmail.com" style="text-decoration:none">gbrielamonteiroreis@gmail.com</a>
-          <br>
-          <a href="https://www.linkedin.com/in/gbrielareis" rel="noopener" target="_blank">linkedin.com/in/gbrielareis/</a>
+          <a href="tel:+5511989352441">11 98935-2441</a>
+          <a href="mailto:gbrielamonteiroreis@gmail.com">gbrielamonteiroreis@gmail.com</a>
+          <a class="in" href="https://www.linkedin.com/in/gbrielareis" target="_blank" rel="noopener">linkedin.com/in/gbrielareis/</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-</main>
+<footer>© 2026 Gabriela Reis</footer>
+<button class="top" id="top-btn" type="button" aria-label="Back to top / Voltar ao topo">↑</button>
+
+<dialog class="lightbox" id="lb" aria-label="Image viewer">
+  <div class="lb">
+    <button class="close" type="button" aria-label="Close / Fechar">×</button>
+    <button class="prev" type="button" aria-label="Previous / Anterior">‹</button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button class="next" type="button" aria-label="Next / Próxima">›</button>
+  </div>
+</dialog>
+
 <script>
 (function(){
+  document.body.classList.remove('no-js');
   var PT={
- "ctx": "Contexto:",
- "view": "clique aqui para ver o material completo",
- "dl": "Material baixável",
- "sm": "Social media",
- "sc": "Roteiro e legenda",
- "read": "clique aqui para ler",
  "art": "Artigo para o G1",
- "more": "veja mais do meu trabalho em: @unicoskill",
  "blog": "Artigos para blog | Revvo &amp; Metamed",
- "note": "nota da autora",
- "touch": "Vamos conversar!",
- "role": "redatora, analista de conteúdo &amp;<br>criativa",
+ "cta_work": "Ver trabalhos",
+ "ctx": "Contexto:",
+ "dl": "Material baixável",
  "h1": "clique na thumb para assistir :)",
  "h2": "clique no título para ler :)",
+ "more": "veja mais do meu trabalho em: @unicoskill",
+ "nav_about": "Sobre",
+ "nav_blog": "Blog",
+ "nav_contact": "Contato",
+ "nav_work": "Trabalhos",
+ "note": "nota da autora",
  "p0": "Sou uma redatora com experiência em publicidade, redes sociais e conteúdo digital — unindo criatividade, estratégia e storytelling para construir uma comunicação de marca significativa.",
  "p1": "Meu trabalho abrange diversos formatos e canais, desde campanhas publicitárias e conteúdo para redes sociais até anúncios de performance, e-mail marketing e landing pages. Ao longo da minha trajetória, combinei pesquisa, insights de marca e pensamento criativo para desenvolver textos que se conectam com o público e apoiam os objetivos de comunicação.",
+ "p10": "Oi, obrigada por chegar até aqui!",
+ "p11": "Reunir quase cinco anos de trabalho em um pequeno portfólio não é uma tarefa fácil, mas espero que você tenha gostado de conhecer um pouco do que construí até aqui.",
+ "p12": "Nunca fui a pessoa mais extrovertida do mundo. Talvez por isso, ainda criança, tenha encontrado nos livros e nas palavras uma forma de me expressar. Com isso entendi que, por meio da comunicação, seja ela escrita ou falada, podemos compartilhar informações e conhecimento, contar histórias e até mesmo emocionar pessoas.",
+ "p13": "Sou bacharel em Publicidade e Propaganda pela Uninter e atuo como redatora pleno.",
+ "p14": "Nas horas vagas, sou uma entusiasta recém-chegada ao mundo gamer :)",
  "p2": "Este portfólio tem como objetivo apresentar não apenas os trabalhos que criei, mas também a forma como penso enquanto profissional criativo: explorando ideias, compreendendo marcas, encontrando as palavras certas e transformando insights em narrativas envolventes.",
  "p3": "A Tommy Jeans apresenta sua mais recente colaboração, revelando uma coleção para a temporada de inverno que mescla influências dos anos 2000 (Y2K) com o estilo streetwear. Como parte da equipe criativa, trabalhei como redatora, desenvolvendo o conceito da campanha, a mensagem principal e a narrativa. Também colaborei na criação de textos e materiais de comunicação, garantindo consistência com a identidade das marcas e com a direção geral da campanha.",
  "p4": "A coleção remonta às origens da marca em 1985, estruturando-se em torno de uma narrativa de qualidade impecável, design sofisticado e tecnologia de ponta. O trabalho criativo se organiza em 12 temas, que servem para reforçar uma mensagem concisa ao explorar elementos que fortalecem o posicionamento de excelência da marca.",
@@ -305,23 +419,76 @@ h1,h2,h3{font-family:Arial,"Liberation Sans",Helvetica,sans-serif;margin:0;text-
  "p7": "O BePay Bank é uma divisão de negócios da BePay Tech, uma solução pioneira que oferece pagamentos e transferências internacionais instantâneos por meio do Visa Direct.",
  "p8": "Como redatora principal da conta, criei conteúdos para redes sociais e e-mail marketing, além de contribuir para o desenvolvimento da marca, auxiliando na definição de seu tom de voz, mensagens e posicionamento. Também redigi artigos publicados em grandes veículos de mídia, incluindo o G1, ampliando o alcance da marca por meio de conteúdo editorial.",
  "p9": "A Vedas17 é um instituto de pesquisa do tipo <em>boutique</em> que se destaca no mercado por sua abordagem única e personalizada. Assumimos o desafio de redefinir a identidade de modo a refletir sua especialização em pesquisa qualitativa e fortalecer sua autoridade no mercado. Como referência na identificação das motivações e necessidades das pessoas, a Vedas17 é, há muito tempo, uma parceira fundamental para as principais empresas do país, oferecendo orientações baseadas em dados e uma compreensão profunda do mercado.",
- "p10": "Oi, obrigada por chegar até aqui!",
- "p11": "Reunir quase cinco anos de trabalho em um pequeno portfólio não é uma tarefa fácil, mas espero que você tenha gostado de conhecer um pouco do que construí até aqui.",
- "p12": "Nunca fui a pessoa mais extrovertida do mundo. Talvez por isso, ainda criança, tenha encontrado nos livros e nas palavras uma forma de me expressar. Com isso entendi que, por meio da comunicação, seja ela escrita ou falada, podemos compartilhar informações e conhecimento, contar histórias e até mesmo emocionar pessoas.",
- "p13": "Sou bacharel em Publicidade e Propaganda pela Uninter e atuo como redatora pleno.",
- "p14": "Nas horas vagas, sou uma entusiasta recém-chegada ao mundo gamer :)"
+ "read": "clique aqui para ler",
+ "read_post": "Ler o artigo",
+ "role": "redatora, analista de conteúdo &amp;<br>criativa",
+ "sc": "Roteiro e legenda",
+ "sm": "Social media",
+ "t_articles": "Artigos",
+ "t_branding": "Branding",
+ "t_campaign": "Textos de campanha",
+ "t_concept": "Conceito de campanha",
+ "t_edu": "Materiais educacionais",
+ "t_email": "E-mail marketing",
+ "t_identity": "Identidade de marca",
+ "t_internal": "Comunicação interna",
+ "t_messaging": "Mensagem principal",
+ "t_perf": "Campanhas de performance",
+ "t_story": "Narrativa",
+ "t_themes": "12 temas",
+ "t_tone": "Tom de voz",
+ "touch": "Vamos conversar!",
+ "view2": "Ver material completo"
 };
+
   var nodes=document.querySelectorAll('[data-i18n]');
   nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
   var btn=document.getElementById('lang');
-  function set(lang){
-    nodes.forEach(function(n){var k=n.getAttribute('data-i18n');n.innerHTML=lang==='pt'?PT[k]:n.getAttribute('data-en')});
-    document.documentElement.lang=lang==='pt'?'pt-BR':'en';
-    btn.textContent=lang==='pt'?'EN-US':'PT-BR';
-    btn.setAttribute('data-lang',lang);
+  function setLang(l){
+    nodes.forEach(function(n){var k=n.getAttribute('data-i18n');n.innerHTML=l==='pt'&&PT[k]!=null?PT[k]:n.getAttribute('data-en')});
+    document.documentElement.lang=l==='pt'?'pt-BR':'en';
+    btn.textContent=l==='pt'?'EN-US':'PT-BR';
+    btn.setAttribute('data-lang',l);
+    try{localStorage.setItem('lang',l)}catch(e){}
   }
-  btn.addEventListener('click',function(){set(btn.getAttribute('data-lang')==='pt'?'en':'pt')});
+  btn.addEventListener('click',function(){setLang(btn.getAttribute('data-lang')==='pt'?'en':'pt')});
   btn.setAttribute('data-lang','en');
+  try{if(localStorage.getItem('lang')==='pt')setLang('pt')}catch(e){}
+
+  var top=document.getElementById('top-btn');
+  addEventListener('scroll',function(){top.classList.toggle('show',document.documentElement.scrollTop>700)},{passive:true});
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+  var rev=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+    rev.forEach(function(r){io.observe(r)});
+  }else rev.forEach(function(r){r.classList.add('in')});
+
+  var links=[].slice.call(document.querySelectorAll('.bar nav a'));
+  var map=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){var i=map.indexOf(e.target);links.forEach(function(a,j){a.classList.toggle('active',j===i)})}
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    map.forEach(function(s){if(s)so.observe(s)});
+  }
+
+  var dlg=document.getElementById('lb'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
+  var group=[],idx=0;
+  function show(i){idx=(i+group.length)%group.length;var im=group[idx].querySelector('img');img.src=im.currentSrc||im.src;img.alt=im.alt;cap.textContent=im.alt;
+    dlg.querySelector('.prev').hidden=dlg.querySelector('.next').hidden=group.length<2}
+  document.querySelectorAll('button.zoom').forEach(function(b){
+    b.addEventListener('click',function(){
+      var g=b.closest('[data-gallery]');group=[].slice.call(g.querySelectorAll('button.zoom'));
+      if(!dlg.open)dlg.showModal();show(group.indexOf(b));
+    });
+  });
+  dlg.querySelector('.close').addEventListener('click',function(){dlg.close()});
+  dlg.querySelector('.prev').addEventListener('click',function(){show(idx-1)});
+  dlg.querySelector('.next').addEventListener('click',function(){show(idx+1)});
+  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.classList.contains('lb'))dlg.close()});
+  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
 })();
 </script>
 </body>

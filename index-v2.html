@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriela Reis — Creative, Strategist &amp; Copywriter</title>
+<meta name="description" content="Portfolio of Gabriela Reis, creative, strategist and copywriter from Brazil. Campaigns, social media, articles and branding for Tommy Hilfiger, Tommy Jeans x HIGH, Unico Skill, BePay Bank, Revvo, Metamed and Vedas17.">
+<meta name="theme-color" content="#5e1006">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Nunito:wght@400;600;800&family=Fraunces:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#5e1006; --brand-2:#7d1a0c; --brand-dark:#3b0a04;
+  --gold:#cfc98f; --bg:#f4f1ee; --surface:#fff; --text:#241714; --muted:#6a5a55;
+  --radius:18px; --shadow:0 10px 30px rgba(60,10,4,.12); --shadow-lg:0 20px 50px rgba(60,10,4,.2);
+  --head:"Archivo",Arial,"Liberation Sans",sans-serif; --body:"Nunito",system-ui,sans-serif;
+  --header-h:64px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.05;text-transform:uppercase}
+p{margin:0 0 1rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--brand-dark);padding:.6rem 1rem;z-index:100;font-weight:800}
+.skip:focus{left:1rem;top:1rem}
+
+/* Progress bar */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;z-index:60;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--gold)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(94,16,6,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;height:var(--header-h);border-bottom:1px solid rgba(255,255,255,.08)}
+.site-header .wrap{height:100%;display:flex;align-items:center;gap:1.5rem}
+.logo{font:900 1.25rem var(--head);letter-spacing:.04em;text-decoration:none;margin-right:auto}
+.logo span{color:var(--gold)}
+.nav{display:flex;gap:.25rem}
+.nav a{text-decoration:none;font:800 .8rem var(--head);letter-spacing:.1em;text-transform:uppercase;padding:.55rem .9rem;border-radius:999px;opacity:.85;transition:background .2s,opacity .2s}
+.nav a:hover{background:rgba(255,255,255,.12);opacity:1}
+.nav a.active{background:var(--gold);color:var(--brand-dark);opacity:1}
+.lang{font:800 .8rem var(--head);letter-spacing:.08em;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:.45rem .95rem;cursor:pointer;transition:background .2s,color .2s}
+.lang:hover{background:#fff;color:var(--brand)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.55rem;font:800 .85rem var(--head);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:.95rem 1.5rem;border-radius:999px;background:var(--brand);color:#fff;border:2px solid var(--brand);transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn svg{width:1.1em;height:1.1em;transition:transform .2s}
+.btn:hover svg{transform:translateX(3px)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--brand-dark)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{background:#fff;color:var(--brand)}
+.btn.outline{background:transparent;color:var(--brand)}
+.btn.outline:hover{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{background:radial-gradient(1100px 600px at 85% -10%,#8a1c0e 0,transparent 60%),radial-gradient(800px 500px at -10% 110%,#3b0a04 0,transparent 60%),var(--brand);color:#fff;min-height:calc(100vh - var(--header-h));min-height:calc(100svh - var(--header-h));display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:4rem 0 5rem}
+.hero .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:3.5rem;align-items:center}
+.eyebrow{font:800 .8rem var(--head);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem;display:flex;align-items:center;gap:.75rem}
+.eyebrow::before{content:"";width:2.5rem;height:2px;background:var(--gold)}
+.hero h1{font-weight:900;font-size:clamp(3.6rem,10vw,8.5rem);letter-spacing:-.025em}
+.hero .role{font:600 clamp(1.2rem,2.6vw,1.8rem)/1.25 var(--head);color:var(--gold);margin:1.25rem 0 2rem;text-transform:none}
+.hero .lead{font-size:1.2rem;line-height:1.65;max-width:34rem;color:#fbeee9;margin-bottom:2rem}
+.hero .actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:2rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:.8rem;letter-spacing:.2em;color:var(--gold);margin-bottom:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:0;padding:0}
+.chips li{font:700 .85rem var(--body);padding:.5rem 1rem;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.scroll-cue{position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);font:800 .7rem var(--head);letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.7);text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.scroll-cue::after{content:"";width:1.5px;height:28px;background:linear-gradient(var(--gold),transparent);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* Intro */
+.intro{padding:5rem 0 1rem}
+.intro .cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:960px;margin-inline:auto;color:var(--muted);font-size:1.1rem}
+.intro .cols p{margin:0}
+
+/* Sections */
+section.block{padding:5rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:3rem;flex-wrap:wrap}
+.sec-title{font-size:clamp(2rem,5vw,3.4rem);color:var(--brand);font-weight:900;letter-spacing:-.01em}
+.sec-title small{display:block;font:800 .8rem var(--head);letter-spacing:.2em;color:var(--muted);margin-bottom:.75rem}
+
+/* Project */
+.project{background:var(--surface);border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);overflow:hidden;margin-bottom:3rem}
+.p-head{display:grid;grid-template-columns:auto 1fr;gap:1rem 1.5rem;align-items:center;padding:2.25rem 2.5rem 0}
+.p-num{font:900 clamp(2.6rem,6vw,4.5rem)/1 var(--head);color:transparent;-webkit-text-stroke:2px var(--brand);opacity:.9}
+.p-head h3{font-size:clamp(1.5rem,3.4vw,2.4rem);color:var(--brand);font-weight:900}
+.tags{grid-column:1 / -1;display:flex;gap:.5rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.tags li{font:800 .72rem var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--brand);background:rgba(94,16,6,.08);padding:.4rem .85rem;border-radius:999px}
+.p-body{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding:1.5rem 2.5rem 2rem}
+.p-body p{margin:0;max-width:62ch}
+.p-body strong,.label{font:800 .78rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--brand);display:block;margin-bottom:.35rem}
+.gallery{display:grid;gap:6px}
+.zoom{position:relative;padding:0;border:0;background:var(--brand-dark);cursor:zoom-in;overflow:hidden;display:block;width:100%;height:100%}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.045)}
+.zoom::after{content:"";position:absolute;right:.75rem;bottom:.75rem;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235e1006' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7'/%3E%3C/svg%3E") center/18px no-repeat;opacity:0;transform:scale(.8);transition:opacity .25s,transform .25s}
+.zoom:hover::after,.zoom:focus-visible::after{opacity:1;transform:none}
+.g-tj{grid-template-columns:1.78fr 1fr;aspect-ratio:2.78/1}
+.g-th{grid-template-columns:1.97fr 1fr;aspect-ratio:2.97/1}
+.g-ve{grid-template-columns:1fr 1fr;aspect-ratio:3.56/1}
+
+/* Unico */
+.unico-grid{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:3rem;padding:1.5rem 2.5rem 2.5rem;align-items:start}
+.social4{display:grid;grid-template-columns:1fr 1fr;gap:6px;border-radius:14px;overflow:hidden}
+.social4 .zoom{aspect-ratio:4/5}
+.unico-text .dl{display:flex;gap:1.25rem;align-items:center;margin-top:1.75rem;padding:1rem;border-radius:14px;background:var(--bg)}
+.unico-text .dl .zoom{width:150px;height:auto;aspect-ratio:485/350;flex:none;border-radius:8px}
+.unico-text .dl .label{margin-bottom:.6rem}
+.handle{font:600 .9rem var(--body);color:var(--brand);margin:0}
+.sub-head{padding:0 2.5rem;margin:.5rem 0 1rem;display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.sub-head p{margin:0;font-size:.9rem;color:var(--muted)}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding:0 2.5rem 2.5rem}
+.video{text-decoration:none;display:block;border-radius:22px;position:relative;overflow:hidden;aspect-ratio:9/16;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.video:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.video img{width:100%;height:100%;object-fit:cover}
+.video .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 55%,rgba(36,10,4,.65))}
+.video .play i{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;transition:transform .25s}
+.video:hover .play i{transform:scale(1.12)}
+.video .play i::before{content:"";margin-left:5px;border-left:18px solid var(--brand);border-top:11px solid transparent;border-bottom:11px solid transparent}
+.video .badge{position:absolute;left:50%;bottom:1rem;transform:translateX(-50%);white-space:nowrap;background:var(--brand);color:#fff;font:800 .7rem var(--head);letter-spacing:.1em;text-transform:uppercase;padding:.5rem 1rem;border-radius:999px}
+
+/* BePay */
+.bepay-grid{display:grid;grid-template-columns:1fr minmax(0,460px);gap:3rem;padding:1.5rem 2.5rem 2.5rem;align-items:center}
+.bepay-grid .collage{grid-column:2;grid-row:1}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:6px;border-radius:14px;overflow:hidden}
+.collage .zoom{aspect-ratio:1/1}
+.article{display:block;text-decoration:none;margin-top:1.5rem;padding:1.4rem 1.5rem;border-radius:14px;background:var(--bg);border:1px solid rgba(94,16,6,.12);transition:transform .25s,box-shadow .25s,border-color .25s}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--brand)}
+.article .src{font:700 .8rem var(--body);color:var(--muted)}
+.article b{display:block;font:800 1.25rem/1.25 var(--body);color:#b3170d;margin:.35rem 0}
+.article span.more{font:800 .78rem var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}
+
+/* Blog */
+.blog{background:var(--brand);color:#fff;border-radius:0}
+.blog .sec-title{color:#fff}
+.blog .sec-title small{color:var(--gold)}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.post{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .3s,background .3s,box-shadow .3s}
+.post:hover{transform:translateY(-6px);background:rgba(255,255,255,.12);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.post .thumb{aspect-ratio:16/10;overflow:hidden}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.post:hover .thumb img{transform:scale(1.06)}
+.post .meta{padding:1.25rem 1.4rem 1.5rem;display:flex;flex-direction:column;gap:.75rem;flex:1}
+.post .src{align-self:flex-start;font:800 .68rem var(--head);letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--brand-dark);padding:.3rem .7rem;border-radius:999px}
+.post h3{font:700 1.1rem/1.35 "Fraunces",Georgia,serif;font-style:italic;text-transform:none;color:#fff}
+.post .go{margin-top:auto;font:800 .75rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.4rem}
+.blog .hint{color:rgba(255,255,255,.75);margin:-1.5rem 0 2rem;font-size:.95rem}
+
+/* Vedas */
+.vedas .gallery{margin-top:0}
+
+/* About */
+.about{padding:6rem 0}
+.about .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:4rem;align-items:start}
+.about .quote{font:italic 500 clamp(1.5rem,3vw,2.1rem)/1.3 "Fraunces",Georgia,serif;color:var(--brand);margin-bottom:1.75rem}
+.about p{color:var(--muted)}
+.polaroid{background:#faf8f3;padding:1rem 1rem 4.5rem;border-radius:4px;box-shadow:var(--shadow-lg);transform:rotate(2.5deg);max-width:380px;margin:0 auto;border:1px solid rgba(0,0,0,.06);transition:transform .4s}
+.polaroid:hover{transform:rotate(0)}
+.polaroid img{width:100%;aspect-ratio:1.045/1;object-fit:cover;object-position:50% 0}
+.polaroid figcaption{font:italic 500 1.2rem "Fraunces",Georgia,serif;color:var(--brand);text-align:center;margin-top:1.2rem}
+.contact{margin-top:3rem;background:var(--brand);color:#fff;border-radius:calc(var(--radius) + 6px);padding:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.contact h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.contact li a{display:flex;align-items:center;gap:.9rem;text-decoration:none;padding:.85rem 1.1rem;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);transition:background .2s,transform .2s;word-break:break-all}
+.contact li a:hover{background:rgba(255,255,255,.18);transform:translateX(4px)}
+.contact li svg{width:22px;height:22px;flex:none;color:var(--gold)}
+
+footer{padding:2rem 0 3rem;text-align:center;color:var(--muted);font-size:.9rem}
+.to-top{position:fixed;right:1.25rem;bottom:1.25rem;width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s,background .2s;z-index:40}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand-2)}
+
+/* Lightbox */
+dialog.lightbox{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100%;height:100%;color:#fff}
+dialog.lightbox::backdrop{background:rgba(20,5,3,.92)}
+.lb{width:100%;height:100%;display:grid;place-items:center;padding:3.5rem 1rem}
+.lb figure{margin:0;display:grid;gap:.75rem;justify-items:center}
+.lb img{max-width:min(92vw,1200px);max-height:80vh;width:auto;height:auto;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb figcaption{font-size:.9rem;opacity:.8;text-align:center}
+.lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.5rem;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.3)}
+.lb .close{top:1rem;right:1rem}
+.lb .prev{left:1rem;top:50%}
+.lb .next{right:1rem;top:50%}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.no-js .reveal{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero .grid,.about .grid,.contact,.intro .cols,.unico-grid,.bepay-grid{grid-template-columns:1fr}
+  .bepay-grid .collage{grid-column:auto;grid-row:auto}
+  .blog-grid{grid-template-columns:1fr 1fr}
+  .p-body{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .nav{display:none}
+  .p-head,.p-body,.unico-grid,.bepay-grid,.sub-head,.videos{padding-left:1.25rem;padding-right:1.25rem}
+  .g-tj,.g-th,.g-ve{grid-template-columns:1fr;aspect-ratio:auto}
+  .g-tj .zoom,.g-th .zoom,.g-ve .zoom{height:auto}
+  .blog-grid,.videos{grid-template-columns:1fr}
+  .videos{max-width:340px;margin-inline:auto}
+  .contact{padding:1.5rem}
+  .scroll-cue{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Skip to content / Ir para o conteúdo</a>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Gabriela Reis">GR<span>.</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work"><span data-i18n="nav_work">Work</span></a>
+      <a href="#blog"><span data-i18n="nav_blog">Blog</span></a>
+      <a href="#about"><span data-i18n="nav_about">About</span></a>
+      <a href="#contact"><span data-i18n="nav_contact">Contact</span></a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Switch language">PT-BR</button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow"><span data-i18n="eyebrow">Portfolio · 2026</span></div>
+      <h1>Gabriela<br>Reis</h1>
+      <p class="role"><span data-i18n="role">creative, strategist &amp;<br>copywriter</span></p>
+      <p class="lead"><span data-i18n="p0">I’m a Creative Copywriter with a background in advertising, social media and digital content — bringing together creativity, strategy and storytelling to build meaningful brand communication.</span></p>
+      <div class="actions">
+        <a class="btn gold" href="#work"><span data-i18n="cta_work">View my work</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#contact"><span data-i18n="cta_contact">Get in touch</span></a>
+      </div>
+    </div>
+    <aside class="hero-card reveal">
+      <h2><span data-i18n="brands">Brands I’ve worked with</span></h2>
+      <ul class="chips">
+        <li>Tommy Jeans x HIGH</li><li>Tommy Hilfiger</li><li>Unico Skill</li><li>BePay Bank</li><li>Revvo</li><li>Metamed</li><li>Vedas17</li>
+      </ul>
+    </aside>
+  </div>
+  <a class="scroll-cue" href="#intro"><span data-i18n="scroll">Scroll</span></a>
+</section>
+
+<!-- INTRO -->
+<section class="intro" id="intro">
+  <div class="wrap">
+    <div class="cols reveal">
+      <p><span data-i18n="p1">My work spans different formats and channels, from advertising campaigns and social media content to performance ads, email marketing and landing pages. Throughout my experience, I’ve combined research, brand insights and creative thinking to develop copy that connects with audiences and supports communication goals.</span></p>
+      <p><span data-i18n="p2">This portfolio is meant to showcase not only the work I’ve created, but also how I think as a creative — exploring ideas, understanding brands, finding the right words and turning insights into compelling stories.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2 class="sec-title"><small><span data-i18n="work_kicker">Portfolio</span></small><span data-i18n="work_title">Selected work</span></h2></div>
+
+    <!-- 01 Tommy Jeans -->
+    <article class="project reveal" id="tommy-jeans">
+      <header class="p-head">
+        <span class="p-num" aria-hidden="true">01</span><h3>Tommy Jeans x HIGH Company</h3>
+        <ul class="tags"><li><span data-i18n="t_concept">Campaign concept</span></li><li><span data-i18n="t_messaging">Core messaging</span></li><li><span data-i18n="t_story">Storytelling</span></li></ul>
+      </header>
+      <div class="p-body">
+        <div><strong><span data-i18n="ctx">Context:</span></strong><p><span data-i18n="p3">Tommy Jeans introduces its latest collaboration, unveiling a collection for the winter season. Blending Y2K influences with streetwear. As part of the creative team, I worked as a copywriter, developing the campaign concept, core messaging, and storytelling. I also contributed to creative copy and communication assets, ensuring consistency with the brands’ identities and the campaign’s overall direction.</span></p></div>
+        <a class="btn outline" href="https://www.behance.net/gallery/209497983/Tommy-Jeans-X-HIGH" target="_blank" rel="noopener"><span data-i18n="view2">View complete material</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="gallery g-tj" data-gallery="tj">
+        <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.48.12.jpeg" width="1400" height="788" loading="lazy" alt="Tommy Jeans x HIGH — campaign collage"></button>
+        <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.48.12%20%281%29.jpeg" width="1200" height="1200" loading="lazy" alt="Tommy Jeans x HIGH — campaign post"></button>
+      </div>
+    </article>
+
+    <!-- 02 Tommy Hilfiger -->
+    <article class="project reveal" id="tommy-hilfiger">
+      <header class="p-head">
+        <span class="p-num" aria-hidden="true">02</span><h3>Tommy Hilfiger | 1985</h3>
+        <ul class="tags"><li><span data-i18n="t_campaign">Campaign copy</span></li><li><span data-i18n="t_themes">12 themes</span></li></ul>
+      </header>
+      <div class="p-body">
+        <div><strong><span data-i18n="ctx">Context:</span></strong><p><span data-i18n="p4">The collection draws upon the brand’s origins in 1985, centered on a narrative of impeccable quality, sophisticated design, and cutting-edge technology. The creative work is organized into 12 themes, which serve to reinforce a concise message by exploring elements that strengthen the brand’s positioning of excellence.</span></p></div>
+        <a class="btn outline" href="https://www.behance.net/gallery/205874389/Tommy-Hilfiger-1985" target="_blank" rel="noopener"><span data-i18n="view2">View complete material</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="gallery g-th" data-gallery="th">
+        <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.50.11%20%281%29.jpeg" width="1400" height="712" loading="lazy" alt="Tommy Hilfiger 1985 — It's Tommy"></button>
+        <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.50.11.jpeg" width="1080" height="1080" loading="lazy" alt="Tommy Hilfiger 1985 — Less is more"></button>
+      </div>
+    </article>
+
+    <!-- 03 Unico Skill -->
+    <article class="project reveal" id="unico-skill">
+      <header class="p-head">
+        <span class="p-num" aria-hidden="true">03</span><h3>Unico Skill</h3>
+        <ul class="tags"><li><span data-i18n="sm">Social media</span></li><li><span data-i18n="t_edu">Educational materials</span></li><li><span data-i18n="t_perf">Performance campaigns</span></li><li><span data-i18n="t_internal">Internal communications</span></li></ul>
+      </header>
+      <div class="unico-grid">
+        <div class="social4" data-gallery="unico">
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23.jpeg" width="1078" height="1350" loading="lazy" alt="Unico Skill — As pessoas não estão estudando IA"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20%283%29.jpeg" width="1170" height="1463" loading="lazy" alt="Unico Skill — iFood disponibiliza educação ilimitada"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20%282%29.jpeg" width="1080" height="1350" loading="lazy" alt="Unico Skill — Talento abre portas"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.23%20%281%29.jpeg" width="1080" height="1350" loading="lazy" alt="Unico Skill — Como seria se você tivesse acesso à educação"></button>
+        </div>
+        <div class="unico-text">
+          <strong class="label"><span data-i18n="ctx">Context:</span></strong>
+          <p><span data-i18n="p5">Unico Skill is a corporate education platform that connects companies and employees with learning and professional development opportunities.</span></p>
+          <p><span data-i18n="p6">Worked as a copywriter, developing content for social media, educational materials, performance campaigns, and internal communications. I created brand-aligned messaging tailored to different audiences and communication goals, translating topics related to education and professional development into engaging and accessible content.</span></p>
+          <p class="handle"><span data-i18n="more">see more of my work at: @unicoskill</span></p>
+          <div class="dl">
+            <a class="zoom" href="https://drive.google.com/file/d/1TBey8R3OEzOWomuVtHKqNGsMIcA7iLt7/view" target="_blank" rel="noopener" style="cursor:pointer"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.51.54.jpeg" width="485" height="350" loading="lazy" alt="O impacto mensurável do vale-educação"></a>
+            <div><span class="label"><span data-i18n="dl">Downloadable material</span></span><a class="btn outline" href="https://drive.google.com/file/d/1TBey8R3OEzOWomuVtHKqNGsMIcA7iLt7/view" target="_blank" rel="noopener"><span data-i18n="read2">Read the material</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="sub-head"><span class="label" style="margin:0"><span data-i18n="sc_title">Videos</span></span><p><span data-i18n="h1">click on the cover to watch :)</span></p></div>
+      <div class="videos">
+        <a class="video" href="https://www.instagram.com/p/DfXTfkAB6t1/" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13%20%282%29.jpeg" width="900" height="1600" loading="lazy" alt="Quem mais busca aprender sobre saúde mental em 2026?"><span class="play"><i></i></span><span class="badge"><span data-i18n="sc">Script and caption</span></span></a>
+        <a class="video" href="https://www.instagram.com/p/DdCpO_wAVG_/" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13%20%281%29.jpeg" width="640" height="1136" loading="lazy" alt="Terminei os estudos"><span class="play"><i></i></span><span class="badge"><span data-i18n="sc">Script and caption</span></span></a>
+        <a class="video" href="https://www.instagram.com/p/DdFMYoWABaF/" target="_blank" rel="noopener"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.52.13.jpeg" width="640" height="1136" loading="lazy" alt="Em profissionais melhores"><span class="play"><i></i></span><span class="badge"><span data-i18n="sc">Script and caption</span></span></a>
+      </div>
+    </article>
+
+    <!-- 04 BePay -->
+    <article class="project reveal" id="bepay">
+      <header class="p-head">
+        <span class="p-num" aria-hidden="true">04</span><h3>BePay Bank</h3>
+        <ul class="tags"><li><span data-i18n="sm">Social media</span></li><li><span data-i18n="t_email">Email marketing</span></li><li><span data-i18n="t_tone">Tone of voice</span></li><li><span data-i18n="t_articles">Articles</span></li></ul>
+      </header>
+      <div class="bepay-grid">
+        <div>
+          <strong class="label"><span data-i18n="ctx">Context:</span></strong>
+          <p><span data-i18n="p7">BePay Bank is a business division of BePay Tech, a pioneering solution offering instant international payments and transfers through Visa Direct.</span></p>
+          <p><span data-i18n="p8">As the account's lead copywriter, I created content for social media and email marketing, while also contributing to the brand's development, helping shape its tone of voice, messaging, and positioning. I also wrote articles featured in major media outlets, including G1, expanding the brand's reach through editorial content.</span></p>
+          <a class="article" href="https://g1.globo.com/sp/campinas-regiao/especial-publicitario/bepay-bank/bepay-bank-transferencias-internacionais/noticia/2024/03/21/anywhere-office-uma-realidade-do-mundo-moderno.ghtml" target="_blank" rel="noopener">
+            <span class="label"><span data-i18n="art">Article writing</span></span>
+            <span class="src">G1 · BePay Bank - Transferências Internacionais</span>
+            <b>Anywhere office: uma realidade do mundo moderno</b>
+            <span class="more"><span data-i18n="read_article">Read the article</span> →</span>
+          </a>
+        </div>
+        <div class="collage" data-gallery="bepay">
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40.jpeg" width="1080" height="1080" loading="lazy" alt="BePay Bank — O mundo mais próximo e seguro para todos"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20%281%29.jpeg" width="800" height="800" loading="lazy" alt="BePay Bank x g1"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20%282%29.jpeg" width="600" height="600" loading="lazy" alt="BePay Bank — Envie dinheiro para o mundo todo de forma"></button>
+          <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.54.40%20%283%29.jpeg" width="600" height="600" loading="lazy" alt="BePay Bank — Transferências internacionais"></button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="block blog" id="blog">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2 class="sec-title"><small><span data-i18n="blog_kicker">Content</span></small><span data-i18n="blog">Blog Articles | Revvo &amp; Metamed</span></h2></div>
+    <p class="hint"><span data-i18n="h2">click on the title to read :)</span></p>
+    <div class="blog-grid">
+      <a class="post reveal" href="http://revvo.com.br/como-criar-um-plano-de-onboarding-personalizado/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46.jpeg" width="1538" height="864" loading="lazy" alt=""></div>
+        <div class="meta"><span class="src">Revvo</span><h3>Como Criar um Plano de Onboarding Personalizado</h3><span class="go"><span data-i18n="read_post">Read the post</span> →</span></div>
+      </a>
+      <a class="post reveal" href="https://www.metamed.com.br/blog/seguranca-e-saude-no-trabalho-no-aplicativo-esocial" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%282%29.jpeg" width="1600" height="1066" loading="lazy" alt=""></div>
+        <div class="meta"><span class="src">Metamed</span><h3>Segurança e Saúde no Trabalho no aplicativo eSocial</h3><span class="go"><span data-i18n="read_post">Read the post</span> →</span></div>
+      </a>
+      <a class="post reveal" href="https://revvo.com.br/o-impacto-dos-treinamentos-para-liderancas-na-performance-da-empresa/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.06.13.jpeg" width="1600" height="1062" loading="lazy" alt=""></div>
+        <div class="meta"><span class="src">Revvo</span><h3>O Impacto dos Treinamentos para Lideranças na Performance da Empresa</h3><span class="go"><span data-i18n="read_post">Read the post</span> →</span></div>
+      </a>
+      <a class="post reveal" href="https://www.metamed.com.br/blog/julho-amarelo-mes-de-conscientizacao-das-hepatites-virais" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%284%29.jpeg" width="1600" height="1066" loading="lazy" alt=""></div>
+        <div class="meta"><span class="src">Metamed</span><h3>Julho Amarelo - Mês de conscientização das hepatites virais</h3><span class="go"><span data-i18n="read_post">Read the post</span> →</span></div>
+      </a>
+      <a class="post reveal" href="https://revvo.com.br/guia-pratico-de-como-medir-o-roi-do-treinamento-e-desenvolvimento/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%281%29.jpeg" width="739" height="415" loading="lazy" alt=""></div>
+        <div class="meta"><span class="src">Revvo</span><h3>Guia prático de como medir o ROI do Treinamento e Desenvolvimento</h3><span class="go"><span data-i18n="read_post">Read the post</span> →</span></div>
+      </a>
+      <a class="post reveal" href="https://www.metamed.com.br/blog/tudo-o-que-voce-precisa-saber-sobre-a-nr-06" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/WhatsApp%20Image%202026-12-11%20at%2020.05.46%20%283%29.jpeg" width="626" height="417" loading="lazy" alt=""></div>
+        <div class="meta"><span class="src">Metamed</span><h3>Tudo o que você precisa saber sobre a NR-06</h3><span class="go"><span data-i18n="read_post">Read the post</span> →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VEDAS -->
+<section class="block vedas" id="vedas">
+  <div class="wrap">
+    <article class="project reveal">
+      <header class="p-head">
+        <span class="p-num" aria-hidden="true">05</span><h3>Vedas17 | Branding</h3>
+        <ul class="tags"><li><span data-i18n="t_branding">Branding</span></li><li><span data-i18n="t_identity">Brand identity</span></li></ul>
+      </header>
+      <div class="p-body">
+        <div><strong><span data-i18n="ctx">Context:</span></strong><p><span data-i18n="p9">Vedas17 is a boutique research institute that stands out in the market with its unique and personalized approach. We took on the challenge of redefining Vedas17's identity to reflect its expertise in qualitative research and to strengthen its authority in the market. As a reference in uncovering people's motivations and needs, Vedas17 is a long-standing essential partner to the country's leading companies, offering data-driven guidance and deep market understanding.</span></p></div>
+        <a class="btn outline" href="https://www.behance.net/gallery/201966403/Branding-Vedas17" target="_blank" rel="noopener"><span data-i18n="view2">View complete material</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="gallery g-ve" data-gallery="ve">
+        <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.17.jpeg" width="1400" height="788" loading="lazy" alt="Vedas17 — dados sobre pessoas"></button>
+        <button class="zoom" type="button"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.18.jpeg" width="1400" height="788" loading="lazy" alt="Vedas17 — coletar, entender, transformar"></button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <h2 class="sec-title"><small><span data-i18n="about_kicker">About me</span></small><span data-i18n="note">author's note</span></h2>
+        <p class="quote" style="margin-top:1.5rem"><span data-i18n="p10">Hi, and thank you for making it this far!</span></p>
+        <p><span data-i18n="p11">Fitting almost five years of work into one little portfolio isn't easy, but I hope you've enjoyed exploring it.</span></p>
+        <p><span data-i18n="p12">I've never been the most extroverted person in the room, but I've always been drawn to words. From an early age, I developed a love for reading and writing, and discovered how communication — in all its forms — can share knowledge, tell stories, spark ideas, and even move people.</span></p>
+        <p><span data-i18n="p13">Former student in Advertising and Marketing at Uninter and currently work as a Mid-Level Copywriter.</span></p>
+        <p><span data-i18n="p14">Outside of work, I'm a recent gaming enthusiast :)</span></p>
+      </div>
+      <figure class="polaroid reveal"><img src="images/WhatsApp%20Image%202026-12-11%20at%2019.56.51.jpeg" width="1200" height="1600" loading="lazy" alt="Gabriela Reis"><figcaption>Gabriela Reis</figcaption></figure>
+    </div>
+
+    <div class="contact reveal" id="contact">
+      <h2><span data-i18n="touch2">Let’s talk</span></h2>
+      <ul>
+        <li><a href="tel:+5511989352441"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>11 98935-2441</a></li>
+        <li><a href="mailto:gbrielamonteiroreis@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>gbrielamonteiroreis@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/gbrielareis" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>linkedin.com/in/gbrielareis</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Gabriela Reis</div></footer>
+<button class="to-top" id="top-btn" type="button" aria-label="Back to top / Voltar ao topo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<dialog class="lightbox" id="lb" aria-label="Image viewer">
+  <div class="lb">
+    <button class="close" type="button" aria-label="Close / Fechar">×</button>
+    <button class="prev" type="button" aria-label="Previous / Anterior">‹</button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button class="next" type="button" aria-label="Next / Próxima">›</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  document.body.classList.remove('no-js');
+  var PT={
+ "about_kicker": "Sobre mim",
+ "art": "Artigo para o G1",
+ "blog": "Artigos para blog | Revvo &amp; Metamed",
+ "blog_kicker": "Conteúdo",
+ "brands": "Marcas com que trabalhei",
+ "cta_contact": "Vamos conversar",
+ "cta_work": "Ver trabalhos",
+ "ctx": "Contexto:",
+ "dl": "Material baixável",
+ "eyebrow": "Portfólio · 2026",
+ "h1": "clique na thumb para assistir :)",
+ "h2": "clique no título para ler :)",
+ "more": "veja mais do meu trabalho em: @unicoskill",
+ "nav_about": "Sobre",
+ "nav_blog": "Blog",
+ "nav_contact": "Contato",
+ "nav_work": "Trabalhos",
+ "note": "nota da autora",
+ "p0": "Sou uma redatora com experiência em publicidade, redes sociais e conteúdo digital — unindo criatividade, estratégia e storytelling para construir uma comunicação de marca significativa.",
+ "p1": "Meu trabalho abrange diversos formatos e canais, desde campanhas publicitárias e conteúdo para redes sociais até anúncios de performance, e-mail marketing e landing pages. Ao longo da minha trajetória, combinei pesquisa, insights de marca e pensamento criativo para desenvolver textos que se conectam com o público e apoiam os objetivos de comunicação.",
+ "p10": "Oi, obrigada por chegar até aqui!",
+ "p11": "Reunir quase cinco anos de trabalho em um pequeno portfólio não é uma tarefa fácil, mas espero que você tenha gostado de conhecer um pouco do que construí até aqui.",
+ "p12": "Nunca fui a pessoa mais extrovertida do mundo. Talvez por isso, ainda criança, tenha encontrado nos livros e nas palavras uma forma de me expressar. Com isso entendi que, por meio da comunicação, seja ela escrita ou falada, podemos compartilhar informações e conhecimento, contar histórias e até mesmo emocionar pessoas.",
+ "p13": "Sou bacharel em Publicidade e Propaganda pela Uninter e atuo como redatora pleno.",
+ "p14": "Nas horas vagas, sou uma entusiasta recém-chegada ao mundo gamer :)",
+ "p2": "Este portfólio tem como objetivo apresentar não apenas os trabalhos que criei, mas também a forma como penso enquanto profissional criativo: explorando ideias, compreendendo marcas, encontrando as palavras certas e transformando insights em narrativas envolventes.",
+ "p3": "A Tommy Jeans apresenta sua mais recente colaboração, revelando uma coleção para a temporada de inverno que mescla influências dos anos 2000 (Y2K) com o estilo streetwear. Como parte da equipe criativa, trabalhei como redatora, desenvolvendo o conceito da campanha, a mensagem principal e a narrativa. Também colaborei na criação de textos e materiais de comunicação, garantindo consistência com a identidade das marcas e com a direção geral da campanha.",
+ "p4": "A coleção remonta às origens da marca em 1985, estruturando-se em torno de uma narrativa de qualidade impecável, design sofisticado e tecnologia de ponta. O trabalho criativo se organiza em 12 temas, que servem para reforçar uma mensagem concisa ao explorar elementos que fortalecem o posicionamento de excelência da marca.",
+ "p5": "A Unico Skill é uma plataforma de educação corporativa que conecta empresas e colaboradores a oportunidades de aprendizado e desenvolvimento profissional.",
+ "p6": "Trabalhei como redatora, desenvolvendo conteúdo para mídias sociais, materiais educacionais, campanhas de performance e comunicações internas. Criei mensagens alinhadas à marca e adaptadas a diferentes públicos e objetivos de comunicação, transformando temas relacionados à educação e ao desenvolvimento profissional em conteúdos envolventes e acessíveis.",
+ "p7": "O BePay Bank é uma divisão de negócios da BePay Tech, uma solução pioneira que oferece pagamentos e transferências internacionais instantâneos por meio do Visa Direct.",
+ "p8": "Como redatora principal da conta, criei conteúdos para redes sociais e e-mail marketing, além de contribuir para o desenvolvimento da marca, auxiliando na definição de seu tom de voz, mensagens e posicionamento. Também redigi artigos publicados em grandes veículos de mídia, incluindo o G1, ampliando o alcance da marca por meio de conteúdo editorial.",
+ "p9": "A Vedas17 é um instituto de pesquisa do tipo <em>boutique</em> que se destaca no mercado por sua abordagem única e personalizada. Assumimos o desafio de redefinir a identidade de modo a refletir sua especialização em pesquisa qualitativa e fortalecer sua autoridade no mercado. Como referência na identificação das motivações e necessidades das pessoas, a Vedas17 é, há muito tempo, uma parceira fundamental para as principais empresas do país, oferecendo orientações baseadas em dados e uma compreensão profunda do mercado.",
+ "read2": "Ler o material",
+ "read_article": "Ler o artigo",
+ "read_post": "Ler o artigo",
+ "role": "redatora, analista de conteúdo &amp;<br>criativa",
+ "sc": "Roteiro e legenda",
+ "sc_title": "Vídeos",
+ "scroll": "Role",
+ "sm": "Social media",
+ "t_articles": "Artigos",
+ "t_branding": "Branding",
+ "t_campaign": "Textos de campanha",
+ "t_concept": "Conceito de campanha",
+ "t_edu": "Materiais educacionais",
+ "t_email": "E-mail marketing",
+ "t_identity": "Identidade de marca",
+ "t_internal": "Comunicação interna",
+ "t_messaging": "Mensagem principal",
+ "t_perf": "Campanhas de performance",
+ "t_story": "Narrativa",
+ "t_themes": "12 temas",
+ "t_tone": "Tom de voz",
+ "touch2": "Vamos conversar",
+ "view2": "Ver material completo",
+ "work_kicker": "Portfólio",
+ "work_title": "Trabalhos selecionados"
+};
+
+  /* Language */
+  var nodes=document.querySelectorAll('[data-i18n]');
+  nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
+  var btn=document.getElementById('lang');
+  function setLang(l){
+    nodes.forEach(function(n){var k=n.getAttribute('data-i18n');n.innerHTML=l==='pt'&&PT[k]!=null?PT[k]:n.getAttribute('data-en')});
+    document.documentElement.lang=l==='pt'?'pt-BR':'en';
+    btn.textContent=l==='pt'?'EN-US':'PT-BR';
+    btn.setAttribute('data-lang',l);
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  btn.addEventListener('click',function(){setLang(btn.getAttribute('data-lang')==='pt'?'en':'pt')});
+  btn.setAttribute('data-lang','en');
+  try{if(localStorage.getItem('lang')==='pt')setLang('pt')}catch(e){}
+
+  /* Scroll progress, back-to-top */
+  var bar=document.getElementById('bar'),top=document.getElementById('top-btn');
+  function onScroll(){
+    var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+    top.classList.toggle('show',h.scrollTop>700);
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+  /* Reveal on scroll */
+  var rev=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    rev.forEach(function(r){io.observe(r)});
+  }else rev.forEach(function(r){r.classList.add('in')});
+
+  /* Active nav link */
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var map=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){var i=map.indexOf(e.target);links.forEach(function(a,j){a.classList.toggle('active',j===i)})}
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    map.forEach(function(s){if(s)so.observe(s)});
+  }
+
+  /* Lightbox */
+  var dlg=document.getElementById('lb'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
+  var group=[],idx=0;
+  function show(i){idx=(i+group.length)%group.length;var im=group[idx].querySelector('img');img.src=im.currentSrc||im.src;img.alt=im.alt;cap.textContent=im.alt;
+    dlg.querySelector('.prev').hidden=dlg.querySelector('.next').hidden=group.length<2}
+  document.querySelectorAll('button.zoom').forEach(function(b){
+    b.addEventListener('click',function(){
+      var g=b.closest('[data-gallery]');group=[].slice.call(g.querySelectorAll('button.zoom'));
+      if(!dlg.open)dlg.showModal();show(group.indexOf(b));
+    });
+  });
+  dlg.querySelector('.close').addEventListener('click',function(){dlg.close()});
+  dlg.querySelector('.prev').addEventListener('click',function(){show(idx-1)});
+  dlg.querySelector('.next').addEventListener('click',function(){show(idx+1)});
+  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.classList.contains('lb'))dlg.close()});
+  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+})();
+</script>
+</body>
+</html>
